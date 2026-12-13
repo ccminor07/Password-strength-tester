@@ -1,4 +1,6 @@
 #include <iostream>
+#include <cctype>
+#include <vector>
 #include <string>
 #include <fstream>
 #include "password.hpp"
