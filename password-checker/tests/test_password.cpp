@@ -1,6 +1,6 @@
 #define DOCTEST_CONFIG_IMPLEMENT_WITH_MAIN
 #include <string>
-#include "/Users/canyonminor/-CS1-Fall-26/final_project/doctest.h"
+#include "/Users/canyonminor/password-strength-tester/password-checker/doctest.h"
 #include "../src/password.hpp"
 #include "../src/password.cpp"
 
